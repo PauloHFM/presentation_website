@@ -85,13 +85,22 @@ icon = "fa-brands fa-github fa-2x"
 weight = 1
 url = "https://github.com/PauloHFM/"
 
+# Résumé: one entry per language. `lang` is read by the override in
+# layouts/_partials/home/social.html, which only shows an entry on the page
+# whose language matches (entries without `lang` show on every language).
 [[params.social]]
-name = "CV"
+name = "CV (English)"
 icon = "fa-solid fa-id-card fa-2x"
 weight = 2
+lang = "en"
 url = "https://drive.google.com/file/d/1c8ZlG9FhbSOwFpdtOhVlTZZZ9D5Y1Qgy/view?usp=sharing"
-# How to make this in pt-br too?
-# https://drive.google.com/file/d/1B0mKu3fuaNd7fEyecyP4epi7IFqzkbQy/view?usp=drive_link
+
+[[params.social]]
+name = "Currículo (Português)"
+icon = "fa-solid fa-id-card fa-2x"
+weight = 2
+lang = "pt-br"
+url = "https://drive.google.com/file/d/1B0mKu3fuaNd7fEyecyP4epi7IFqzkbQy/view?usp=sharing"
 
 # [[params.social]]
 # name = "Twitter"
