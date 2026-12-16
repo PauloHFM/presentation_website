@@ -1,0 +1,26 @@
+{{- /*
+  Override of themes/coder/layouts/_partials/home/social.html.
+  Adds: an entry with a `lang` param (e.g. the English / Portuguese résumé in
+  hugo.toml) only shows on the site language it matches; entries without
+  `lang` show everywhere. Also adds a hover tooltip (title) with the name.
+*/ -}}
+{{ $lang := .Site.Language.Name }}
+{{ with .Site.Params.social }}
+<ul>
+  {{ range sort . "weight" }}
+    {{ if or (not .lang) (eq .lang $lang) }}
+    {{ if .icon }}
+      <li>
+        <a href="{{ .url | safeURL }}" aria-label="{{ .name }}" title="{{ .name }}" {{ if .rel }}rel="{{ .rel }}"{{ end }} {{ if .target }}target="{{ .target }}"{{ end }} {{ if .type }}type="{{ .type }}"{{ end }}>
+          <i class="{{ .icon }}" aria-hidden="true"></i>
+        </a>
+      </li>
+    {{ else }}
+      <li>
+        <a href="{{ .url | safeURL }}" aria-label="{{ .name }}" {{ if .rel }}rel="{{ .rel }}"{{ end }} {{ if .target }}target="{{ .target }}"{{ end }}>{{ .name }}</a>
+      </li>
+    {{ end }}
+    {{ end }}
+  {{ end }}
+</ul>
+{{ end }}

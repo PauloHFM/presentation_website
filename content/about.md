@@ -8,7 +8,7 @@ author = "paulohfm"
 
 Greetings! I'm Paulo, and I'm delighted you've found your way to my website.
 
-I reside near the beautiful coastline of Brazil, where my days are filled with cooking, learning, exercising, and indulging in YouTube and Netflix. I harbor dreams of living in various places around the world, but as they say, one step at a time!
+I live near São Paulo, Brazil, where my days are filled with cooking, learning, exercising, and indulging in YouTube and Netflix. I harbor dreams of living in various places around the world, but as they say, one step at a time!
 
 On the professional front, I'm an experienced Data Engineer with a degree in Engineering Physics. Over the past eight years, I've worn multiple hats as a Data Engineer, BI Developer, and Data Analyst.
 

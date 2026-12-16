@@ -8,7 +8,7 @@ author = "paulohfm"
 
 Saudações! Eu sou Paulo, e estou muito feliz que você encontrou meu site.
 
-Eu moro perto na costa do Brasil, onde meus dias são preenchidos com culinária, aprendizado, exercícios, e como todo bom humano, YouTube e Netflix. Tenho sonhos de viver em vários lugares ao redor do mundo... Mas hoje em dia não posso, então, um passo de cada vez!
+Eu moro perto de São Paulo, onde meus dias são preenchidos com culinária, aprendizado, exercícios, e como todo bom humano, YouTube e Netflix. Tenho sonhos de viver em vários lugares ao redor do mundo... Mas hoje em dia não posso, então, um passo de cada vez!
 
 No âmbito profissional,  tenho experiência como Engenheiro de Dados e tenho formação em Engenharia Física. Nos últimos oito anos, desempenhei vários papéis como Engenheiro de Dados, Desenvolvedor de BI e Analista de Dados.
 
